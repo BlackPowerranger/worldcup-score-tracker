@@ -1,4 +1,4 @@
-# \# World Cup 2026 Score Tracker
+# \World Cup 2026 Score Tracker
 
 # 
 
@@ -8,7 +8,7 @@
 
 # 
 
-# \## Features
+# \Features
 
 # \- Fetches live match data daily from openfootball/worldcup.json
 
@@ -20,7 +20,7 @@
 
 # 
 
-# \## Project Structure
+# \Project Structure
 
 # \- `fetcher.py` — HTTP requests and JSON parsing
 
@@ -32,7 +32,7 @@
 
 # 
 
-# \## Setup
+# \Setup
 
 # 1\. Install dependencies: `pip install requests`
 
